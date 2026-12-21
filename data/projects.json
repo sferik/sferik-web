@@ -117,6 +117,16 @@
       "stars": 331
     },
     {
+      "name": "mutant",
+      "url": "https://rubygems.org/gems/mutant",
+      "description": "Mutation testing for Ruby.",
+      "gem": "mutant",
+      "repo": "mbj/mutant",
+      "downloads": 2134491,
+      "stars": 2221,
+      "with": "unparser"
+    },
+    {
       "name": "delayed_job",
       "url": "https://rubygems.org/gems/delayed_job",
       "description": "Database-backed background jobs.",
