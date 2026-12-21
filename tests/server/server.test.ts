@@ -5,6 +5,7 @@ import assert from "node:assert/strict";
 import http from "node:http";
 import { spawn, spawnSync } from "node:child_process";
 import os from "node:os";
+import { isDeepStrictEqual } from "node:util";
 import path from "node:path";
 import type { AddressInfo } from "node:net";
 import ajv from "ajv";
@@ -1062,6 +1063,16 @@ describe("live data", () => {
       );
       return (JSON.parse(res.body) as { github: unknown }).github;
     };
+    // A load goes on after the request that set it off has been answered, and
+    // /status says what became of it only once it's done. So this waits for
+    // that, a second at most, before it says what /status does.
+    const settledOf = async (app: App, expected: unknown) => {
+      for (let tries = 0; tries < 200; tries++) {
+        if (isDeepStrictEqual(await statusOf(app), expected)) break;
+        await new Promise((r) => setTimeout(r, 5));
+      }
+      return statusOf(app);
+    };
     // Without a token, GitHub is never asked with one.
     const anonymous = await serve({ fetch: fakeNet().fetch });
     await graphOf(anonymous);
@@ -1076,16 +1087,16 @@ describe("live data", () => {
     // The token expires. The numbers still come, the other way: only this says that they do.
     answer = () => new Response("", { status: 401 });
     clock += 3600e3;
-    await graphOf(app);
-    const graph = await graphOf(app); // the first sends what it had, and loads again
-    assert.equal(graph.live, true);
-    assert.deepEqual(await statusOf(app), { asked: "2026-10-08T13:00:00Z", answered: "2026-10-08T12:00:00Z", error: "https://api.github.com/graphql: 401" });
+    await graphOf(app); // sends what it had, and loads again
+    const failed = { asked: "2026-10-08T13:00:00Z", answered: "2026-10-08T12:00:00Z", error: "https://api.github.com/graphql: 401" };
+    assert.deepEqual(await settledOf(app, failed), failed);
+    assert.equal((await graphOf(app)).live, true);
     // And when it answers again, nothing is wrong.
     answer = () => Response.json(answered());
     clock += 3600e3;
     await graphOf(app);
-    await graphOf(app);
-    assert.deepEqual(await statusOf(app), { asked: "2026-10-08T14:00:00Z", answered: "2026-10-08T14:00:00Z", error: null });
+    const again = { asked: "2026-10-08T14:00:00Z", answered: "2026-10-08T14:00:00Z", error: null };
+    assert.deepEqual(await settledOf(app, again), again);
     await app.close();
   });
 
