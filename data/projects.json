@@ -1,7 +1,7 @@
 {
   "command": "ls -lS ~/src",
-  "snapshot": "2026-12-21",
-  "totalDownloads": 5680439946,
+  "snapshot": "2026-12-22",
+  "totalDownloads": 5683626785,
   "gemCount": 83,
   "more": "https://github.com/sferik?tab=repositories",
   "projects": [
@@ -11,7 +11,7 @@
       "description": "One interface to every Ruby JSON library.",
       "gem": "multi_json",
       "repo": "sferik/multi_json",
-      "downloads": 1214407673,
+      "downloads": 1214988649,
       "stars": 28
     },
     {
@@ -20,7 +20,7 @@
       "description": "One interface to every Ruby XML library.",
       "gem": "multi_xml",
       "repo": "sferik/multi_xml",
-      "downloads": 633994452,
+      "downloads": 634410418,
       "stars": 171
     },
     {
@@ -29,7 +29,7 @@
       "description": "Code coverage for Ruby.",
       "gem": "simplecov",
       "repo": "simplecov-ruby/simplecov",
-      "downloads": 533480336,
+      "downloads": 533910210,
       "stars": 4923
     },
     {
@@ -38,8 +38,8 @@
       "description": "Fast, reliable background jobs for Ruby.",
       "gem": "robin",
       "repo": "sferik/robin",
-      "downloads": 6999,
-      "stars": 3,
+      "downloads": 7049,
+      "stars": 4,
       "with": "simplecov"
     },
     {
@@ -48,8 +48,8 @@
       "description": "Fails CI when a change makes Ruby slower.",
       "gem": "duel",
       "repo": "sferik/duel-ruby",
-      "downloads": 21366,
-      "stars": 39,
+      "downloads": 22232,
+      "stars": 40,
       "with": "robin"
     },
     {
@@ -58,7 +58,7 @@
       "description": "Middleware for the Faraday HTTP client.",
       "gem": "faraday_middleware",
       "repo": "lostisland/faraday_middleware",
-      "downloads": 476381152,
+      "downloads": 476516039,
       "stars": 556
     },
     {
@@ -67,7 +67,7 @@
       "description": "GitHub API Ruby client.",
       "gem": "octokit",
       "repo": "octokit/octokit.rb",
-      "downloads": 410530773,
+      "downloads": 410746320,
       "stars": 3948
     },
     {
@@ -76,7 +76,7 @@
       "description": "Ruby client for OAuth 2.0.",
       "gem": "oauth2",
       "repo": "ruby-oauth/oauth2",
-      "downloads": 292807802,
+      "downloads": 293026734,
       "stars": 2178
     },
     {
@@ -85,8 +85,8 @@
       "description": "Multi-provider authentication for Rack.",
       "gem": "omniauth",
       "repo": "omniauth/omniauth",
-      "downloads": 239454400,
-      "stars": 8105,
+      "downloads": 239697245,
+      "stars": 8106,
       "with": "simple_oauth"
     },
     {
@@ -95,7 +95,7 @@
       "description": "A fast, chainable HTTP client for Ruby.",
       "gem": "http",
       "repo": "httprb/http",
-      "downloads": 225018034,
+      "downloads": 225160029,
       "stars": 3079
     },
     {
@@ -104,7 +104,7 @@
       "description": "Define equality and hashing from a few keys.",
       "gem": "equalizer",
       "repo": "dkubb/equalizer",
-      "downloads": 133592071,
+      "downloads": 133615643,
       "stars": 204
     },
     {
@@ -113,7 +113,7 @@
       "description": "Turns Ruby syntax trees back into source.",
       "gem": "unparser",
       "repo": "mbj/unparser",
-      "downloads": 106523666,
+      "downloads": 106569530,
       "stars": 331
     },
     {
@@ -122,7 +122,7 @@
       "description": "Mutation testing for Ruby.",
       "gem": "mutant",
       "repo": "mbj/mutant",
-      "downloads": 2134585,
+      "downloads": 2137121,
       "stars": 2221,
       "with": "unparser"
     },
@@ -132,7 +132,7 @@
       "description": "Database-backed background jobs.",
       "gem": "delayed_job",
       "repo": "collectiveidea/delayed_job",
-      "downloads": 69558356,
+      "downloads": 69595141,
       "stars": 4819
     },
     {
@@ -141,7 +141,7 @@
       "description": "Memoize method return values.",
       "gem": "memoizable",
       "repo": "dkubb/memoizable",
-      "downloads": 61254440,
+      "downloads": 61269152,
       "stars": 113
     },
     {
@@ -150,7 +150,7 @@
       "description": "RubyGems.org API Ruby client.",
       "gem": "gems",
       "repo": "rubygems/gems",
-      "downloads": 58650766,
+      "downloads": 58690421,
       "stars": 142
     },
     {
@@ -159,7 +159,7 @@
       "description": "Builds and verifies OAuth headers.",
       "gem": "simple_oauth",
       "repo": "laserlemon/simple_oauth",
-      "downloads": 43728132,
+      "downloads": 43738822,
       "stars": 78,
       "with": "oauth2"
     },
@@ -169,7 +169,7 @@
       "description": "A toolkit for building null objects.",
       "gem": "naught",
       "repo": "avdi/naught",
-      "downloads": 32603381,
+      "downloads": 32613800,
       "stars": 1060
     },
     {
@@ -178,7 +178,7 @@
       "description": "Twitter API Ruby client.",
       "gem": "twitter",
       "repo": "sferik/twitter-ruby",
-      "downloads": 28700545,
+      "downloads": 28708152,
       "stars": 4565
     },
     {
@@ -187,7 +187,7 @@
       "description": "Splits a stream of bytes into tokens.",
       "gem": "buftok",
       "repo": "sferik/buftok",
-      "downloads": 28574406,
+      "downloads": 28582705,
       "stars": 11
     },
     {
@@ -196,7 +196,7 @@
       "description": "Admin interface for any Rails app.",
       "gem": "rails_admin",
       "repo": "railsadminteam/rails_admin",
-      "downloads": 13749930,
+      "downloads": 13756890,
       "stars": 7953
     },
     {
@@ -205,7 +205,7 @@
       "description": "OpenAI API Ruby client.",
       "gem": "openai",
       "repo": "openai/openai-ruby",
-      "downloads": 3343095,
+      "downloads": 3359834,
       "stars": 489
     },
     {
@@ -214,7 +214,7 @@
       "description": "X API Ruby client.",
       "gem": "x",
       "repo": "sferik/x-ruby",
-      "downloads": 584361,
+      "downloads": 586524,
       "stars": 109,
       "with": "twitter"
     },
@@ -224,7 +224,7 @@
       "description": "MLB Stats API Ruby client.",
       "gem": "mlb",
       "repo": "sferik/mlb-ruby",
-      "downloads": 144481,
+      "downloads": 144515,
       "stars": 68
     },
     {
@@ -233,7 +233,7 @@
       "description": "Strict boolean assertions for Minitest.",
       "gem": "minitest-strict",
       "repo": "sferik/minitest-strict",
-      "downloads": 24650,
+      "downloads": 24907,
       "stars": 8
     },
     {
@@ -242,7 +242,7 @@
       "description": "NBA Stats API Ruby client.",
       "gem": "nba",
       "repo": "sferik/nba-ruby",
-      "downloads": 13348,
+      "downloads": 13351,
       "stars": 3,
       "with": "mlb"
     },
@@ -252,7 +252,7 @@
       "description": "Ruby client for my car.",
       "gem": "tesla",
       "repo": "sferik/tesla-ruby",
-      "downloads": 6413,
+      "downloads": 6415,
       "stars": 1
     },
     {
@@ -261,7 +261,7 @@
       "description": "Ruby client for this website.",
       "gem": "sferik",
       "repo": "sferik/sferik-ruby",
-      "downloads": 338,
+      "downloads": 339,
       "stars": 1,
       "with": "tesla"
     },
@@ -271,7 +271,7 @@
       "description": "Assert how many objects a block allocates.",
       "gem": "minitest-memory",
       "repo": "sferik/minitest-memory",
-      "downloads": 8466,
+      "downloads": 8643,
       "stars": 15,
       "with": "minitest-strict"
     },
@@ -281,7 +281,7 @@
       "description": "Command-line power tool for X, in Rust.",
       "gem": "t",
       "repo": "sferik/x-cli",
-      "downloads": 322125,
+      "downloads": 322213,
       "stars": 5612,
       "with": "x"
     },
